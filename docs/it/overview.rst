@@ -42,7 +42,9 @@ Ministero dell'Interno. Il CieID Server svolge le seguenti funzioni:
    Autenticazione;
 
 -  Invia gli attributi qualificati all'erogatore
-   di servizio previo consenso esplicito da parte dell'utente;
+   di servizio previo consenso esplicito da parte dell'utente (gli
+   attributi non noti, o noti solo parzialmente, al CieID Server possono
+   essere omessi dalla risposta);
 
 -  Invia all'erogatore di servizio una asserzione di autenticazione firmata dal Ministero dell'Interno; tale
    asserzione costituisce prova di avvenuto riconoscimento dell'utente da
